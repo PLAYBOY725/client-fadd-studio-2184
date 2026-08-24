@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FADD Studio | Luxury Architecture & Interior Design in Indiranagar, Bangalore</title>
+    <meta name="description" content="FADD Studio - Award-winning luxury architecture and interior design firm in Indiranagar, Bangalore. Elevate your space with our signature end-to-end design solutions.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        luxury: '#1a1a1a',
+                        accent: '#c5a059',
+                        light: '#f9f7f2'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-mesh { background: radial-gradient(circle at top right, #fdfbf7, #f0ede8); }
+        .hidden-content { display: none; }
+    </style>
+</head>
+<body class="bg-light text-slate-900 font-sans antialiased">
+
+    <!-- Top Bar -->
+    <div class="bg-luxury text-white text-xs py-2 px-4 flex justify-between items-center z-50">
+        <div class="flex items-center gap-2">
+            <span class="text-accent">★</span> 4.9 Rating (120+ Google Reviews)
+        </div>
+        <div class="hidden md:block">Indiranagar, Bangalore • Luxury Architecture & Interior Design</div>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 bg-white/90 backdrop-blur-md shadow-sm z-40">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold font-heading tracking-tighter uppercase text-luxury">FADD<span class="text-accent">Studio</span></div>
+            <div class="hidden md:flex gap-8 text-sm font-medium">
+                <a href="#services" class="hover:text-accent transition">Services</a>
+                <a href="#why-us" class="hover:text-accent transition">Philosophy</a>
+                <a href="#contact" class="hover:text-accent transition">Contact</a>
+            </div>
+            <a href="#booking" class="bg-luxury text-white px-6 py-2.5 text-sm font-semibold hover:bg-accent transition-all rounded-sm">Book Consultation</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative py-20 px-6 gradient-mesh">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <div class="inline-flex items-center gap-2 px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-semibold uppercase tracking-wider mb-6">
+                    <span class="text-yellow-500">★★★★★</span> Verified Luxury Partner
+                </div>
+                <h1 class="text-5xl md:text-7xl font-heading font-extrabold leading-tight mb-6">Redefining <br><span class="text-accent">Luxury Living</span> in Bangalore.</h1>
+                <p class="text-lg text-slate-600 mb-8 max-w-lg">From architectural concept to bespoke interiors. FADD Studio crafts high-end residential and commercial spaces defined by sophistication and precision.</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#booking" class="bg-accent text-white px-8 py-4 font-bold rounded-sm shadow-xl hover:opacity-90">Request Quote</a>
+                    <a href="https://wa.me/919900291900?text=Hello%20FADD%20Studio,%20I%20want%20to%20inquire%20about%20your%20services." class="border border-luxury px-8 py-4 font-bold rounded-sm hover:bg-luxury hover:text-white transition">WhatsApp Us</a>
+                </div>
+            </div>
+            <div class="bg-white p-8 rounded-sm shadow-2xl border-t-4 border-accent">
+                <div class="grid grid-cols-2 gap-6 text-center">
+                    <div class="p-4 bg-slate-50">
+                        <div class="text-3xl font-bold text-accent mb-1">12+</div>
+                        <div class="text-xs uppercase tracking-widest">Years Experience</div>
+                    </div>
+                    <div class="p-4 bg-slate-50">
+                        <div class="text-3xl font-bold text-accent mb-1">120+</div>
+                        <div class="text-xs uppercase tracking-widest">Client Reviews</div>
+                    </div>
+                </div>
+                <p class="mt-8 italic text-slate-500 text-sm">"The attention to detail in our Indiranagar villa was nothing short of perfection. Truly a VIP experience."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-20 max-w-7xl mx-auto px-6">
+        <h2 class="text-4xl font-heading font-bold mb-12 text-center">Bespoke Design Solutions</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {[
+                {t: "Signature Consultation", d: "Strategic vision and site feasibility assessment."},
+                {t: "Turnaround Package", d: "Complete implementation for rapid, luxury delivery."},
+                {t: "Enterprise Care", d: "Tailored solutions for commercial luxury assets."},
+                {t: "VIP 24/7 Support", d: "Dedicated design management for high-net-worth clients."}
+            ].map(s => `
+                <div class="p-8 border border-slate-200 hover:border-accent transition-all hover:-translate-y-2 cursor-pointer">
+                    <div class="w-12 h-12 bg-light border border-accent mb-6"></div>
+                    <h3 class="text-xl font-bold mb-3">${s.t}</h3>
+                    <p class="text-sm text-slate-600">${s.d}</p>
+                </div>
+            `).join('')}
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section id="booking" class="py-20 bg-luxury text-white">
+        <div class="max-w-3xl mx-auto px-6">
+            <h2 class="text-3xl font-heading font-bold mb-8 text-center">Start Your Journey</h2>
+            <form id="contactForm" class="space-y-4">
+                <div id="statusBanner" class="hidden p-4 bg-green-600 text-white text-center font-bold mb-6">Message Sent Successfully. Our lead architect will reach out shortly.</div>
+                <div class="grid md:grid-cols-2 gap-4">
+                    <input type="text" placeholder="Full Name" required class="w-full p-4 bg-transparent border border-slate-700 outline-none focus:border-accent">
+                    <input type="email" placeholder="Email Address" required class="w-full p-4 bg-transparent border border-slate-700 outline-none focus:border-accent">
+                </div>
+                <select class="w-full p-4 bg-transparent border border-slate-700 outline-none focus:border-accent text-slate-400">
+                    <option>Interested In: Signature Consultation</option>
+                    <option>Interested In: Turnaround Package</option>
+                    <option>Interested In: Enterprise Care</option>
+                </select>
+                <textarea placeholder="Tell us about your space..." rows="4" class="w-full p-4 bg-transparent border border-slate-700 outline-none focus:border-accent"></textarea>
+                <button type="submit" class="w-full bg-accent p-4 font-bold uppercase tracking-widest hover:bg-white hover:text-luxury transition">Request Consultation</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-20 max-w-4xl mx-auto px-6">
+        <h2 class="text-3xl font-heading font-bold mb-12 text-center">Design Insights</h2>
+        <div class="space-y-4">
+            {[
+                {q: "What areas do you serve?", a: "We primarily serve high-end residential and commercial projects in Indiranagar and across Bangalore."},
+                {q: "What is your design philosophy?", a: "We blend functionality with ultra-luxury aesthetics to create timeless spaces."},
+                {q: "How does the VIP 24/7 support work?", a: "VIP clients receive a dedicated project manager reachable round-the-clock during the execution phase."}
+            ].map((faq, i) => `
+                <div class="border-b border-slate-200">
+                    <button onclick="toggleFaq(${i})" class="w-full text-left py-6 font-bold flex justify-between">${faq.q} <span>+</span></button>
+                    <div id="faq-${i}" class="hidden-content pb-6 text-slate-600">${faq.a}</div>
+                </div>
+            `).join('')}
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-white text-center text-sm border-t border-slate-100">
+        <p class="font-bold text-luxury mb-4">FADD STUDIO | Indiranagar, Bangalore</p>
+        <p class="text-slate-500">© 2024 FADD Studio. All Rights Reserved.</p>
+        <div class="mt-6 flex justify-center gap-6">
+            <a href="mailto:contact@faddstudio.com" class="hover:text-accent">Email</a>
+            <a href="tel:+919900291900" class="hover:text-accent">+91 99002 91900</a>
+        </div>
+    </footer>
+
+    <script>
+        // Form Logic
+        document.getElementById('contactForm').onsubmit = function(e) {
+            e.preventDefault();
+            const banner = document.getElementById('statusBanner');
+            banner.classList.remove('hidden');
+            this.reset();
+            setTimeout(() => banner.classList.add('hidden'), 5000);
+        };
+
+        // FAQ Toggle
+        function toggleFaq(id) {
+            const el = document.getElementById('faq-' + id);
+            el.classList.toggle('hidden-content');
+        }
+    </script>
+</body>
+</html>
